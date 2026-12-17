@@ -1,0 +1,143 @@
+// caseStudy (nepovinné, každé pole zvlášť): { role, did: [...], result, learned }
+
+export const projects = [
+  {
+    id: 'soucek',
+    title: 'Souček Whisky',
+    text: 'E-shop pro nezávislého kurátora a distributora whisky. Běží na Shopify s vlastní šablonou, jejíž kód si píšeme a spravujeme sami. Design jsme navrhli ve dvou, web stavím přes Claude Code. Pod sebe jsem si vzala marketing a propagaci, píšu newslettery a propagovali jsme i první ročník festivalu Prague Spirit Fest.',
+    tags: ['Shopify', 'Liquid', 'Claude Code', 'Marketing', 'Newslettery'],
+    sheet: { species: 'Whiskya souceki', year: '2026', det: 'tým dvou' },
+    image: null,
+    placeholder: 'Render: sud a lahev whisky',
+    shot: '/shots/soucek.webp',
+    shotSize: [1200, 592],
+    links: [
+      { label: 'soucekwhisky.cz', href: 'https://soucekwhisky.cz' },
+    ],
+    caseStudy: {
+      role: 'Pracujeme ve dvou. Design jsme navrhli společně, web stavím přes Claude Code a s klientem komunikujeme oba. Marketing a propagaci mám na starosti já.',
+      did: [
+        'Návrh designu e-shopu',
+        'Vlastní šablona na Shopify, kód spravujeme sami',
+        'Vývoj webu přes Claude Code a nasazování změn na živý web',
+        'Marketing, propagace a newslettery',
+        'Propagace prvního ročníku festivalu Prague Spirit Fest',
+      ],
+      result: 'E-shop běží od července 2026 na soucekwhisky.cz.',
+    },
+  },
+  {
+    id: 'prague-spirit-fest',
+    title: 'Prague Spirit Fest',
+    text: 'Web whisky festivalu, za kterým stojí Souček Whisky. Po prvním ročníku, který jsme propagovali, jsem postavila web na ten další. Je napsaný v čistém HTML, CSS a JavaScriptu bez frameworku a běží na Netlify.',
+    tags: ['HTML', 'CSS', 'JavaScript', 'Eventy'],
+    sheet: { species: 'Spiritus festivus', year: '2026', det: 'vlastní' },
+    image: null,
+    placeholder: 'Náhled přidám',
+    shot: '/shots/prague-spirit-fest.webp',
+    shotSize: [1200, 592],
+    links: [
+      { label: 'praguespiritfest.cz', href: 'https://www.praguespiritfest.cz/' },
+    ],
+    caseStudy: null,
+  },
+  {
+    id: 'zahrada-nalad',
+    title: 'Zahrada nálad',
+    text: 'Webová aplikace pro sledování nálady. Můj úplně první pokus o větší projekt: s parťačkou jsme ji postavily během víkendového hackathonu v Digitální akademii Web v Czechitas. Celý kód v Reactu, včetně práce s API, jsme psaly samy od základu.',
+    tags: ['React', 'API', 'Czechitas'],
+    sheet: { species: 'Moodus hortensis', year: '2025', det: 'tým dvou' },
+    image: '/renders/lekniny.webp',
+    shot: '/shots/zahrada-nalad.webp',
+    imageAlt: 'Dva růžové lekníny a kulaté listy nad ostrůvkem s jezírkem, 3D render z Blenderu',
+    links: [
+      { label: 'Vyzkoušet', href: 'https://daweb-projekt.netlify.app/' },
+      { label: 'Kód na GitHubu', href: 'https://github.com/hana-bendova/projekt-zahrada-nalad' },
+    ],
+    caseStudy: null,
+  },
+  {
+    id: 'piskvorky',
+    title: 'Piškvorky',
+    text: 'Hodně jednoduché piškvorky. Byl to můj úplně první mini projekt, který jsem postavila sama jako úkol v Digitální akademii Web v Czechitas. Učila jsem se na něm od základů principy programování v JavaScriptu, HTML a CSS.',
+    tags: ['HTML', 'CSS', 'JavaScript', 'Czechitas'],
+    sheet: { species: 'Ludus quinque', year: '2025', det: 'vlastní' },
+    image: null,
+    placeholder: 'Render: hrací plán s kolečky a křížky z pastelové hlíny',
+    shot: '/shots/piskvorky.webp',
+    links: [
+      { label: 'Zahrát si', href: 'https://hana-bendova.github.io/projekt-piskvorky/' },
+      { label: 'Kód na GitHubu', href: 'https://github.com/hana-bendova/projekt-piskvorky' },
+    ],
+    caseStudy: null,
+  },
+  {
+    id: 'zeptej-se-vedce',
+    title: 'Zeptej se vědce',
+    text: 'Projekt, který propojuje veřejnost s vědeckou komunitou. Zeptat se může kdokoli na cokoli a odpovídají skuteční vědci. Pořádáme i živé debaty a jezdíme do škol. Vystudovala jsem experimentální biologii, a tak jsem tu začala jako jedna z odpovídajících, pak jsem převzala community management a sociální sítě. Dnes pomáhám i s eventy, webem a Discordem.',
+    tags: ['Sociální sítě', 'Komunita', 'Discord', 'Eventy'],
+    sheet: { species: 'Scientia communicans', year: '2024–nyní', det: 'IKV, z. ú.' },
+    image: null,
+    placeholder: 'Render: dvě komiksové bubliny, otázka a odpověď',
+    shot: '/shots/zeptej-se-vedce.webp',
+    shotSize: [1200, 1197],
+    links: [
+      { label: 'zeptejsevedce.cz', href: 'https://zeptejsevedce.cz/' },
+      { label: 'Instagram', href: 'https://www.instagram.com/zeptejsevedce/' },
+    ],
+    caseStudy: null,
+  },
+  {
+    id: 'umch',
+    title: 'ÚMCH AV ČR',
+    text: 'Na Ústavu makromolekulární chemie Akademie věd ČR dělám PR a komunikaci vědy. Starám se, aby se novinky dostaly k lidem uvnitř ústavu i mimo něj, a tlumočím mezi vědci, veřejností a médii. Pořádáme akce, na kterých vědu přibližujeme nejen dětem, a chystáme populárně naučnou encyklopedii o polymerech.',
+    tags: ['PR', 'Popularizace', 'Eventy'],
+    sheet: { species: 'Macromolecula socialis', year: '2026–nyní', det: 'ÚMCH AV ČR' },
+    image: null,
+    placeholder: 'Render: molekula z pastelových kuliček jako květenství',
+    // Vějíř slidů z carouselu o biopolymerech.
+    slides: ['biopolymery', 'hedvabi', 'pavucina', 'chitin'].map((n) => `/shots/umch/${n}.webp`),
+    links: [],
+    caseStudy: null,
+  },
+  {
+    id: 'kafemlejnek',
+    title: 'Kafemlejnek',
+    text: 'Nový podcast o vědě a jejím zákulisí. Starám se o všechny jeho kanály: Facebook, Instagram, LinkedIn, YouTube, Spotify a další podcastové platformy. Grafiku a fotky dodává tým podcastu, já je publikuju. Podcast i jeho sítě se teprve rozjíždějí.',
+    tags: ['Sociální sítě', 'Podcast', 'YouTube', 'Spotify'],
+    sheet: { species: 'Coffea loquax', year: '2026', det: 'Kafemlejnek' },
+    image: null,
+    placeholder: 'Ukázky přidám',
+    shot: '/shots/kafemlejnek.webp',
+    shotSize: [1200, 798],
+    links: [
+      { label: 'Instagram', href: 'https://www.instagram.com/kafemlejnek_podcast/' },
+      { label: 'YouTube', href: 'https://www.youtube.com/@Kafemlejnekpodcast' },
+    ],
+    caseStudy: null,
+  },
+  {
+    id: 'skolstvi',
+    title: 'Aplikace pro školství',
+    text: 'Aplikace na mapování učebního pokroku, která slouží učitelům, studentům i rodičům. Učitel v ní zaznamenává, co student umí a co ještě ne. V týmu mám na starosti frontend, který píšu v Reactu a TypeScriptu a pomáhá mi při tom Claude Code.',
+    tags: ['React', 'TypeScript', 'Frontend', 'Claude Code', 'Ve vývoji'],
+    sheet: { species: 'Schola incognita', year: '2026', det: 'zatím neurčeno' },
+    image: null,
+    sealed: true,
+    placeholder: 'Aplikace je ve vývoji.',
+    shots: [
+      { src: '/shots/mup/login.webp', size: [2000, 947], alt: 'Úvodní obrazovka' },
+      { src: '/shots/mup/hodina.webp', size: [2000, 850], alt: 'Detail hodiny s pokrokem studentů' },
+      { src: '/shots/mup/prehled.webp', size: [2000, 962], alt: 'Přehled hodin, šablon a předmětů' },
+    ],
+    links: [],
+    caseStudy: null,
+  },
+]
+
+export const projectGroups = [
+  { id: 'social', title: 'Sociální sítě a community management', intro: 'Starám se o sociální sítě a komunity kolem vědy a jednoho podcastu.', order: ['zeptej-se-vedce', 'umch', 'kafemlejnek'] },
+  { id: 'web', title: 'Weby a aplikace', order: ['soucek', 'prague-spirit-fest', 'skolstvi', 'piskvorky', 'zahrada-nalad'] },
+]
+
+export const getProject = (id) => projects.find((p) => p.id === id)
