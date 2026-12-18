@@ -93,8 +93,10 @@ p { text-wrap: pretty; }
 .theme-social { --night: #17231f; --mid: #243a31; --glow: #3f6650; --muted: #a9c1b2; --body: #cfe0d4; }
 .theme-web { --night: #161d2b; --mid: #22304a; --glow: #3b5578; --muted: #a8b6cc; --body: #d1dae8; }
 .stagesec .wrap { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2.2fr); gap: clamp(24px, 4vw, 64px); align-items: center; }
-.stagesec h2 { font-size: clamp(44px, 6vw, 96px); color: #fff7ee; }
-.theme-social h2 { font-size: clamp(36px, 4.4vw, 68px); }
+.stagesec-side { container-type: inline-size; }
+/* Nadpis se řídí šířkou sloupce, ne okna: nejdelší slovo („aplikace“) je ~3,8 em, 20cqi mu nechá rezervu na jiné vykreslení písma */
+.stagesec h2 { font-size: clamp(44px, min(6vw, 20cqi), 96px); color: #fff7ee; }
+.theme-social h2 { font-size: clamp(36px, min(4.4vw, 17cqi), 68px); }
 .stagesec-side > p { color: var(--body); max-width: 22em; }
 .stagesec-list { list-style: none; margin: 28px 0 0; padding: 0; display: grid; gap: 4px; }
 .stagesec-list button { font: 600 clamp(22px, 2.4vw, 30px)/1.2 Fraunces, Georgia, serif; letter-spacing: -.01em; color: var(--muted); background: none; border: 0; padding: 6px 0; cursor: pointer; display: flex; gap: 14px; align-items: baseline; text-align: left; transition: color .2s var(--ease), translate .25s var(--ease); }
